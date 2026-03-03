@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ABC Fitness Studio | Gallery</title>
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header class="site-header">
+<a class="logo-link" href="index.html" aria-label="Go to homepage">
+<img src="./images/logo.png" alt="ABC Fitness Studio logo" width="380" class="logo">
+</a>
+
+<h1 class="visually-hidden">ABC Fitness Studio</h1>
+
+<p class="tagline">Train smarter. Feel stronger. Stay consistent.</p>
+
+<nav class="site-nav" aria-label="Primary">
+<a href="index.html">Home</a>
+<a href="gallery.html" aria-current="page">Gallery</a>
+<a href="about.html">About/Contact</a>
+<a href="community.html">Community</a>
+</nav>
+</header>
+
+<main class="container">
+<section class="card">
+<h2>Product Gallery</h2>
+
+<p>These items represent gear available at ABC Fitness Studio.</p>
+
+<!-- Cart Buttons (3.1 + 3.2) -->
+<div class="cart-actions">
+<button class="btn" type="button" id="view-cart-btn">View Cart</button>
+<button class="btn" type="button" id="clear-cart-btn">Clear Cart</button>
+<button class="btn" type="button" id="process-order-btn">Process Order</button>
+</div>
+
+<div class="table-wrap">
+<table class="product-table">
+<tr>
+<td>
+<h3>Resistance Bands</h3>
+<p>Used for strength, mobility, and warmups.</p>
+<button class="btn add-to-cart" type="button" data-item="Resistance Bands">Add to Cart</button>
+</td>
+
+<td>
+<h3>Training Gloves</h3>
+<p>Grip support for lifting sessions.</p>
+<button class="btn add-to-cart" type="button" data-item="Training Gloves">Add to Cart</button>
+</td>
+
+<td>
+<h3>Water Bottle</h3>
+<p>Reusable bottle for workouts.</p>
+<button class="btn add-to-cart" type="button" data-item="Water Bottle">Add to Cart</button>
+</td>
+</tr>
+
+<tr>
+<td>
+<h3>Foam Roller</h3>
+<p>Helps with muscle recovery.</p>
+<button class="btn add-to-cart" type="button" data-item="Foam Roller">Add to Cart</button>
+</td>
+
+<td>
+<h3>Jump Rope</h3>
+<p>Cardio tool for endurance.</p>
+<button class="btn add-to-cart" type="button" data-item="Jump Rope">Add to Cart</button>
+</td>
+
+<td>
+<h3>Gym Towel</h3>
+<p>Soft towel for training sessions.</p>
+<button class="btn add-to-cart" type="button" data-item="Gym Towel">Add to Cart</button>
+</td>
+</tr>
+</table>
+</div>
+
+</section>
+</main>
+
+<!-- View Cart Modal (3.2) -->
+<div class="modal-overlay" id="cart-modal" aria-hidden="true">
+<div class="modal">
+<h2>Your Cart</h2>
+
+<div id="cart-items">
+<p>Your cart is empty.</p>
+</div>
+
+<div class="modal-actions">
+<button class="btn" type="button" id="close-cart-btn">Close</button>
+</div>
+</div>
+</div>
+
+<footer class="site-footer">
+<p>&copy; 2026 ABC Fitness Studio. All rights reserved.</p>
+
+<nav class="footer-nav" aria-label="Footer">
+<a href="index.html">Home</a>
+<a href="gallery.html">Gallery</a>
+<a href="about.html">About/Contact</a>
+<a href="community.html">Community</a>
+</nav>
+
+<div class="footer-actions">
+<button class="btn subscribe-btn" type="button">Subscribe</button>
+</div>
+</footer>
+
+</body>
+</html>

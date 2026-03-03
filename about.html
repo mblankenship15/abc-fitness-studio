@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ABC Fitness Studio | About & Contact</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <a class="logo-link" href="index.html" aria-label="Go to homepage">
+      <img
+        src="./images/logo.png"
+        alt="ABC Fitness Studio logo"
+        width="380"
+        class="logo">
+    </a>
+
+    <h1 class="visually-hidden">ABC Fitness Studio</h1>
+
+    <p class="tagline">Train smarter. Feel stronger. Stay consistent.</p>
+
+    <nav class="site-nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="about.html" aria-current="page">About/Contact</a>
+      <a href="community.html">Community</a>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container">
+
+    <section class="card">
+      <h2>About Us</h2>
+      <p>
+        ABC Fitness Studio focuses on helping members build consistent,
+        realistic fitness routines through strength training, mobility,
+        and supportive coaching.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Contact Us</h2>
+
+      <!-- 3.1 Required Form -->
+      <form class="contact-form" id="contact-form" action="#" method="post">
+
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            autocomplete="name"
+            required>
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            autocomplete="email"
+            required>
+        </div>
+
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="5"
+            required></textarea>
+        </div>
+
+        <button class="btn" type="submit">Submit</button>
+
+      </form>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <p>&copy; 2026 ABC Fitness Studio. All rights reserved.</p>
+
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="index.html">Home</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="about.html">About/Contact</a>
+      <a href="community.html">Community</a>
+    </nav>
+
+    <div class="footer-actions">
+      <button class="btn subscribe-btn" type="button">Subscribe</button>
+    </div>
+  </footer>
+
+</body>
+</html>
